@@ -1,5 +1,3 @@
-## Example flow
-
 The following illustrates an example flow for using the server through the CLI client.
 
 __Create account__
