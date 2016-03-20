@@ -1,4 +1,4 @@
-- [Overview](https://github.com/ksred/bank/wiki)
+- [Overview](https://github.com/ksred/bank/wiki/Overview)
 - [Installation](https://github.com/ksred/bank/wiki/Installation)
 - [API](https://github.com/ksred/bank/wiki/API)
 - Examples
