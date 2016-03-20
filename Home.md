@@ -4,6 +4,8 @@ _Core banking in Golang_
 
 [![Join the chat at https://gitter.im/ksred/bank](https://badges.gitter.im/ksred/bank.svg)](https://gitter.im/ksred/bank?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
+__[Table Of Contents](https://github.com/ksred/bank/wiki/Table-Of-Contents)__
+
 ## Overview
 
 __Bank__ is an answer to the question “What would banking infrastructure look like if it were built today?”
