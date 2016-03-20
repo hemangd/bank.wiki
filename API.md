@@ -27,6 +27,7 @@ __Response__
 
 ### Fetch Accounts
 Code: `1000`
+
 __Request__
 - Token
 
@@ -35,6 +36,7 @@ __Response__
 
 ### Fetch Single Accounts
 Code: `1001`
+
 __Request__
 - Token
 
@@ -43,6 +45,7 @@ __Response__
 
 ### Fetch Single Account By ID
 Code: `1002`
+
 __Request__
 - Token
 
