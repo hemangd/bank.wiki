@@ -32,7 +32,7 @@ __Request__
 - Token
 
 __Response__
-- JSON of []AccountDetails
+- JSON of `[]AccountDetails`
 
 ### Fetch Single Accounts
 Code: `1001`
@@ -41,7 +41,7 @@ __Request__
 - Token
 
 __Response__
-- JSON of current user's account
+- JSON of current user's account `AccountDetails`
 
 ### Fetch Single Account By ID
 Code: `1002`
@@ -50,7 +50,7 @@ __Request__
 - Token
 
 __Response__
-- JSON of requested user's account
+- JSON of requested user's account `AccountDetails`
 
 ## App auth
 Code: `appauth`
@@ -96,3 +96,26 @@ __Response__
 
 ## Payments
 Code: `pain`
+
+### Credit Transfer
+Code: `1`
+
+__Request__
+- Token
+- SenderAccount@SenderBankAccount
+- ReceiverAccount@ReceiverBankAccount
+- Amount
+
+__Response__
+- Message, error
+
+### Deposit
+Code: `1000`
+
+__Request__
+- Token
+- AccountNumber@BankNumber [Must be token user's account]
+- Amount
+
+__Response__
+- Message, token
