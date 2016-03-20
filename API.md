@@ -55,5 +55,44 @@ __Response__
 ## App auth
 Code: `appauth`
 
+### Auth existing
+Code: `1`
+
+__Request__
+- Token
+
+__Response__
+- Message, error
+
+### Log in
+Code: `2`
+
+__Request__
+- User
+- Password
+
+__Response__
+- Token, error
+
+### Create auth account
+Code: `3`
+
+__Request__
+- User
+- Password
+
+__Response__
+- Token, error
+
+### Remove auth account
+Code: `4`
+
+__Request__
+- User
+- Password (hashed using `sha512`)
+
+__Response__
+- Message, error
+
 ## Payments
 Code: `pain`
