@@ -1,6 +1,6 @@
 This document will list all the available methods with their relevant fields. Examples will be given in the CLI and HTTP API documents.
 
-__Request parameters need to maintain their order__
+__For the CLI: Request parameters need to maintain their order__
 
 ## Account
 Code: `acmt`
