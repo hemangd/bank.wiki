@@ -23,6 +23,13 @@ Either create your own self-signed certs, or purchase them, and place them in th
 - `client.key`
 - `client.pem`
 
+## Update config path
+
+Edit [line 21](https://github.com/ksred/bank/blob/master/configuration/configuration.go#L21) in `configuration.go`
+```
+var configPath = "/Your/Absolute/File/Path"
+```
+
 ## Running the server
 
 Once built, you can run the server:
