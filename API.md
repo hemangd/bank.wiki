@@ -1,0 +1,56 @@
+This document will list all the available methods with their relevant fields.
+
+Examples will be given in the CLI and HTTP API documents.
+
+## Account
+Code: `acmt`
+
+### Open Account
+Code: `1` or `7`
+
+__Request__
+_Requests need to maintain this order_
+- AccountHolderGivenName
+- AccountHolderFamilyName
+- AccountHolderDateOfBirth
+- AccountHolderIdentificationNumber
+- AccountHolderContactNumber1
+- AccountHolderContactNumber2
+- AccountHolderEmailAddress
+- AccountHolderAddressLine1
+- AccountHolderAddressLine2
+- AccountHolderAddressLine3
+- AccountHolderPostalCode
+
+__Response__
+- AccountNumber, Error
+
+### Fetch Accounts
+Code: `1000`
+__Request__
+- Token
+
+__Response__
+- JSON of []AccountDetails
+
+### Fetch Single Accounts
+Code: `1001`
+__Request__
+- Token
+
+__Response__
+- JSON of current user's account
+
+### Fetch Single Account By ID
+Code: `1002`
+__Request__
+- Token
+
+__Response__
+- JSON of requested user's account
+
+## App auth
+Code: `appauth`
+
+## Payments
+Code: `pain`
