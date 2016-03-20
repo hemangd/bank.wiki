@@ -58,7 +58,7 @@ Code: `appauth`
 Code: `1`
 
 __Request__
-- Token
+- UserID
 
 __Response__
 - Message, error
