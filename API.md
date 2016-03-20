@@ -42,11 +42,11 @@ __Request__
 __Response__
 - JSON of current user's account `AccountDetails`
 
-### Fetch Single Account By ID
+### Fetch Single Account By accountHolderIdentificationNumber
 Code: `1002`
 
 __Request__
-- Token
+- accountHolderIdentificationNumber
 
 __Response__
 - JSON of requested user's account `AccountDetails`
