@@ -1,6 +1,8 @@
-- Overview
-- Installation
+- [Overview](https://github.com/ksred/bank/wiki)
+- [Installation](https://github.com/ksred/bank/wiki/Installation)
 - CLI
 - HTTP API
 - Examples
-- License
+ - [CLI](https://github.com/ksred/bank/wiki/Example---CLI)
+ - HTTP API
+- [License](https://github.com/ksred/bank/wiki/License)
