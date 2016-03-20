@@ -55,10 +55,11 @@ __Response__
 Code: `appauth`
 
 ### Auth existing
+_Extends token_
 Code: `1`
 
 __Request__
-- UserID
+- Token
 
 __Response__
 - Message, error
