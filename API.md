@@ -1,6 +1,6 @@
-This document will list all the available methods with their relevant fields.
+This document will list all the available methods with their relevant fields. Examples will be given in the CLI and HTTP API documents.
 
-Examples will be given in the CLI and HTTP API documents.
+__Request parameters need to maintain their order__
 
 ## Account
 Code: `acmt`
@@ -9,7 +9,6 @@ Code: `acmt`
 Code: `1` or `7`
 
 __Request__
-_Requests need to maintain this order_
 - AccountHolderGivenName
 - AccountHolderFamilyName
 - AccountHolderDateOfBirth
