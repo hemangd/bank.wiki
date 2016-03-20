@@ -1,5 +1,3 @@
-## Installation
-
 __Coming soon:__ There will soon be a public facing instance of this server to build and test against.
 
 This project is built using `Go 1.6`, but may work against older versions.
