@@ -12,6 +12,7 @@ In order to develop against this project, clone it using `git clone https://gith
 - `go get github.com/satori/go.uuid`
 - `go get gopkg.in/redis.v3`
 - `go get github.com/gorilla/mux`
+- `go get github.com/shopspring/decimal`
 
 You can then `go build`.
 
@@ -36,6 +37,7 @@ Once built, you can run the server:
 
 - Secure: `./bank server`
 - Insecure: `./bank serverNoTLS`
+- HTTPS REST API: `./bank http`
 
 ## Running the client
 
