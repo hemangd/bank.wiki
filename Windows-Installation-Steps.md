@@ -9,23 +9,30 @@
 4. Setup your Go workspace. C:\work\src\github.com\bvnk
 
 5. Create the GOPATH environment variable and reference your Go workspace path. To add, click System, Advanced system     settings, Environment Variables... and click New... under System variables: Set the variable name to GOPATH and value to   your Go workspace path (e.g. C:\work):
-You can quickly check to ensure your path has been set by opening the command line and typing echo %GOPATH% and check the output: should return "C:\work\"
+You can quickly check to ensure your path has been set by opening the command line and typing `echo %GOPATH%` and check the output: should return "C:\work\"
 
 6. Clone bank source files to C:\work\src\github.com\bnvk
    cd %GOPATH%\src\github.com\bvnk\
    git clone https://github.com/ksred/bank.git
 
 7. Make sure you have all dependencies the project uses:
-   go get github.com/go-sql-driver/mysql
-   go get github.com/satori/go.uuid
-   go get gopkg.in/redis.v3
-   go get github.com/gorilla/mux
-   go get github.com/pzduniak/argon2
-   go get github.com/paulmach/go.geo
-   go get github.com/ksred/apns
-   go get github.com/shopspring/decimal
+`   go get github.com/go-sql-driver/mysql`
+   `go get github.com/satori/go.uuid`
+   `go get gopkg.in/redis.v3`
+   `go get github.com/gorilla/mux`
+   `go get github.com/pzduniak/argon2`
+   `go get github.com/paulmach/go.geo`
+   `go get github.com/ksred/apns`
+   `go get github.com/shopspring/decimal`
 
 8. Go to config.sample.json file and update mysql credentials and change the file name to config.json
 9. GO to server.go and update line 38 with your server cert names (cert, err := tls.LoadX509KeyPair("certs/server.pem", "certs/server.key"))
 10. Go to C:\work\src\github.com\bnvk\bank
-    go build
+    `go build`
+
+11. Run the server:    `bank http```
+12. You will need to run radis server on windows - follow this https://github.com/ServiceStack/redis-windows
+
+Now you should be able to run api calls. Reference: https://www.getpostman.com/collections/23c9be3db52743d99c3f
+
+API flow goes: accountcreate, authcreate, authlogin
