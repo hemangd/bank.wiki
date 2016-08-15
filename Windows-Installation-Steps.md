@@ -15,15 +15,15 @@ You can quickly check to ensure your path has been set by opening the command li
    cd %GOPATH%\src\github.com\bvnk\
    git clone https://github.com/ksred/bank.git
 
-7. Make sure you have all dependencies the project uses:
-    go get github.com/go-sql-driver/mysql
-    go get github.com/satori/go.uuid
-    go get gopkg.in/redis.v3
-    go get github.com/gorilla/mux
-    go get github.com/pzduniak/argon2
-    go get github.com/paulmach/go.geo
-    go get github.com/ksred/apns
-    go get github.com/shopspring/decimal
+7. Make sure you have all dependencies the project uses
+   *  ``go get github.com/go-sql-driver/mysql``
+   *  ``go get github.com/satori/go.uuid``
+   *  ``go get gopkg.in/redis.v3``
+   *  ``go get github.com/gorilla/mux``
+   *  ``go get github.com/pzduniak/argon2``
+   *  ``go get github.com/paulmach/go.geo``
+   *  ``go get github.com/ksred/apns``
+   *  ``go get github.com/shopspring/decimal``
 
 8. Go to config.sample.json file and update mysql credentials and change the file name to config.json
 9. GO to server.go and update line 38 with your server cert names (cert, err := tls.LoadX509KeyPair("certs/server.pem", "certs/server.key"))
