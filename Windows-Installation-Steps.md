@@ -26,7 +26,8 @@ You can quickly check to ensure your path has been set by opening the command li
    *  ``go get github.com/shopspring/decimal``
 
 8. Go to config.sample.json file and update mysql credentials and change the file name to config.json
-9. GO to server.go and update line 38 with your server cert names (cert, err := tls.LoadX509KeyPair("certs/server.pem", "certs/server.key"))
+9. GO to server.go and update line 38 with your server cert names 
+   `(cert, err := tls.LoadX509KeyPair("certs/server.pem", "certs/server.key"))`
 10. Go to C:\work\src\github.com\bnvk\bank
     `go build`
 
