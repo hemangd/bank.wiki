@@ -31,7 +31,7 @@ You can quickly check to ensure your path has been set by opening the command li
     `go build`
 
 11. Run the server:    `bank http```
-12. You will need to run radis server on windows - follow this https://github.com/ServiceStack/redis-windows
+12. You will need to run redis server on windows - follow this https://github.com/ServiceStack/redis-windows
 
 Now you should be able to run api calls. Reference: https://www.getpostman.com/collections/23c9be3db52743d99c3f
 
