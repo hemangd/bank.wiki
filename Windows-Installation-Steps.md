@@ -32,6 +32,7 @@ You can quickly check to ensure your path has been set by opening the command li
 
 11. Run the server:    `bank http```
 12. You will need to run redis server on windows - follow this https://github.com/ServiceStack/redis-windows
+    default redis ip is 127.0.0.1 and port is 6379. If it's a different port, update in config.json
 
 Now you should be able to run api calls. Reference: https://www.getpostman.com/collections/23c9be3db52743d99c3f
 
