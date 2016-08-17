@@ -28,11 +28,13 @@ You can quickly check to ensure your path has been set by opening the command li
 8. Go to config.sample.json file and update mysql credentials and change the file name to config.json
 9. GO to server.go and update line 38 with your server cert names 
    `(cert, err := tls.LoadX509KeyPair("certs/server.pem", "certs/server.key"))`
-10. Go to C:\work\src\github.com\bnvk\bank
+10. Go to configuration/configuration.go and change line 28 to absolute path: `var configPath = "\work\src\github.com\bnvk\bank\config.json"`
+11. Open httpApi.go and uncomment line 33 and comment line 34. Now it should be `err = http.ListenAndServeTLS(":8443", "certs/server.pem", "certs/server.key", router)`
+12. Go to C:\work\src\github.com\bnvk\bank
     `go build`
 
-11. Run the server:    `bank http```
-12. You will need to run redis server on windows - follow this https://github.com/ServiceStack/redis-windows
+13. Run the server:    `bank http```
+14. You will need to run redis server on windows - follow this https://github.com/ServiceStack/redis-windows
     default redis ip is 127.0.0.1 and port is 6379. If it's a different port, update in config.json
 
 Now you should be able to run api calls. Reference: https://www.getpostman.com/collections/23c9be3db52743d99c3f
